@@ -1,6 +1,14 @@
-# RisuAI Realm Plus
+# RisuAI Realm Plus for Project Σ
 
-RisuAI's character hub (realm.risuai.net) as a Project Σ source, a fork of the bundled `risu-realm` that keeps what a plain charx import drops.
+**Browse and import characters from RisuAI's Realm (realm.risuai.net) in Project Σ, keeping the parts a plain charx import drops: the card's assets, regex, triggers and lorebook module.** A fork of Σ's bundled RisuAI Realm source.
+
+> Made by a community member, not the Σ team. Read "What it reads, writes and sends" below before you install.
+
+## Install
+
+1. In Σ, open **Settings > Extensions**, paste `https://github.com/DJLegends1011/sigma-risuai-realm-plus` and press **Install**, or download the zip from [Releases](https://github.com/DJLegends1011/sigma-risuai-realm-plus/releases) and use **Install from a File**.
+2. Restart Σ (it has a server half), then switch **RisuAI Realm Plus** on.
+3. In **Settings > Online**, switch off the bundled **RisuAI Realm**: both claim `realm.risuai.net`.
 
 ## What it does
 
@@ -35,10 +43,6 @@ The Lua and trigger scripts are stored, not run; that is for a separate extensio
 ## Id
 
 The id is `risuai-realm-plus`, not `risu-realm-plus`: Σ refuses an id whose table prefix nests under another's, and `x_risu_realm_plus_` nests under the bundled `risu-realm`'s `x_risu_realm_`. The provider's namespace stays `risu-realm-plus`.
-
-## Notes
-
-Switch off the bundled RisuAI Realm while using this: both claim `realm.risuai.net`.
 
 ## Licence
 
